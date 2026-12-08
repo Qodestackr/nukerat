@@ -17,6 +17,4 @@ In the macOS tree, the capability names point to a mix of areas: file operations
 
 **Hooking is one specialized branch.** It involves observing or changing behavior at a particular boundary, and it brings extra complexity around platform versions, permissions, and stability. It is different from simply listing processes, starting a child process, or calling an OS API. Don’t assume a capability “hooks” something just because it deals with processes.
 
-A practical way to study this repo is to pick one capability and trace **input → dispatcher → capability → OS or network helper → result**. As you go, ask: what data comes in, what state changes, what OS boundary is crossed, and what happens if that call fails? That builds the mental model you’re asking about without needing to learn every low-level technique at once.
-
-Then go enjoy the match.
+A practical way to study this repo is to pick one capability and trace **input → dispatcher → capability → OS or network helper → result**. As you go, ask: what data comes in, what state changes, what OS boundary is crossed, and what happens if that call fails? That builds the mental model I care about without needing to learn every low-level technique at once.
